@@ -92,5 +92,3 @@ jobs:
       - lint
       - test
       - security
-
-    if: github.event_name
